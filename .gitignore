@@ -1,0 +1,27 @@
+# 敏感文件
+*.txt.cookies
+*cookies*.txt
+*_cookies*
+
+# 视频文件（体积大，有版权风险）
+inbox/*.mp4
+inbox/*.mov
+inbox/*.avi
+
+# 转录文本（原始素材，不需要版本管理）
+inbox/*.txt
+
+# 生成的视频输出
+output/*.mp4
+
+# 生成的音频和图片资产
+output/assets/
+
+# Remotion 构建缓存
+remotion/node_modules/
+remotion/.cache/
+remotion/public/
+
+# macOS 系统文件
+.DS_Store
+**/.DS_Store
